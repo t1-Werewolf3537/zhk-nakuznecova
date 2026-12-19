@@ -94,7 +94,7 @@
   <!-- Модуль интерактивного квеста / розыгрыша -->
   <div id="quest-hud-bar" class="quest-hud is-hidden" aria-live="polite">
     <img id="quest-hud-icon" src="img/hot_key.png" alt="">
-    <span id="quest-hud-label">Найдено: 0 из 3</span>
+    <span id="quest-hud-label"> 0 из 3</span>
   </div>
 
   <div id="quest-intro-modal" class="quest-backdrop is-hidden" aria-hidden="true">
@@ -249,12 +249,7 @@
   <button id="mini-map-toggle-btn" class="map-open-button">Планировка</button>
 
   <div id="mini-map-wrapper">
-    <button type="button" id="mini-map-close-btn" aria-label="Свернуть планировку">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
-    </button>
+    <div id="mini-map-close-btn">&times;</div>
     <div id="mini-map-floors" class="map-floors-bar is-hidden"></div>
     <div id="mini-map-viewport" class="map-viewport">
       <div id="mini-map-inner" class="map-inner">
